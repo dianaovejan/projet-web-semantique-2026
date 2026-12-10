@@ -1,8 +1,5 @@
 xquery version "3.1";
-(: 5. Statistiques calculées avec XQuery :
-      compétences et technologies les plus demandées,
-      expérience moyenne par niveau, nombre d'offres par pays.
-   $src : chemin du fichier XML (relatif à ce fichier .xq). :)
+
 declare variable $src as xs:string external := "../xml_xsd_xsl/offres.xml";
 declare variable $top as xs:integer external := 12;
 

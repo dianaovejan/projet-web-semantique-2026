@@ -1,6 +1,5 @@
 xquery version "3.1";
-(: 7. Offres qui respectent au moins 2 des 3 critères (pays, niveau, technologie),
-      triées par expérience demandée croissante ("Non précisé" à la fin). :)
+
 declare copy-namespaces no-preserve, inherit;
 declare variable $src as xs:string external := "../xml_xsd_xsl/offres.xml";
 declare variable $pays as xs:string external := "France";
