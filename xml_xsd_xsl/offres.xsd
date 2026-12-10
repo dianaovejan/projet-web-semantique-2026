@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <xs:simpleType name="NiveauType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="junior"/>
+      <xs:enumeration value="intermédiaire"/>
+      <xs:enumeration value="senior"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="NiveauEQFType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="EQF Level 5 - Short cycle within or linked to the first cycle (undergraduate)"/>
+      <xs:enumeration value="EQF Level 6 - First cycle – Bachelor"/>
+      <xs:enumeration value="EQF Level 7 - Second cycle – Master"/>
+      <xs:enumeration value="EQF Level 8 - Third cycle – Doctorate"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="CorrespondanceSKOSType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="skos:exactMatch"/>
+      <xs:enumeration value="skos:closeMatch"/>
+      <xs:enumeration value="skos:broadMatch"/>
+      <xs:enumeration value="skos:narrowMatch"/>
+      <xs:enumeration value="skos:relatedMatch"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="ExperienceNonPreciseType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Non précisé"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="AnneesExperienceType">
+    <xs:restriction base="xs:nonNegativeInteger">
+      <xs:maxInclusive value="30"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="ExperienceMinimaleType">
+    <xs:union memberTypes="AnneesExperienceType ExperienceNonPreciseType"/>
+  </xs:simpleType>
+
+  <xs:element name="offres">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="offre" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Source" type="xs:string"/>
+              <xs:element name="Lien_de_l_offre" type="xs:string"/>
+              <xs:element name="Date_de_publication" type="xs:date"/>
+              <xs:element name="Titre_original" type="xs:string"/>
+              <xs:element name="Titre_en_anglais" type="xs:string"/>
+              <xs:element name="Entreprise" type="xs:string"/>
+              <xs:element name="Pays" type="xs:string"/>
+              <xs:element name="Niveau" type="NiveauType"/>
+              <xs:element name="Experience_minimale_annees" type="ExperienceMinimaleType"/>
+              <xs:element name="Activites_principales" type="xs:string"/>
+              <xs:element name="Competences_techniques" type="xs:string"/>
+              <xs:element name="Technologies_et_outils" type="xs:string"/>
+              <xs:element name="Certifications" type="xs:string"/>
+              <xs:element name="Niveau_EQF_minimum" type="NiveauEQFType"/>
+              <xs:element name="Domaine_d_etudes_ISCED_F" type="xs:string"/>
+              <xs:element name="Occupation_ESCO" type="xs:string"/>
+              <xs:element name="Type_de_correspondance_SKOS" type="CorrespondanceSKOSType"/>
+              <xs:element name="Mode_de_travail" type="xs:string"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:ID" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

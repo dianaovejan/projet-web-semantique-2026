@@ -1,0 +1,1003 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<offres xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="offres.xsd">
+  <offre id="O01">
+    <Source>hipo.ro</Source>
+    <Lien_de_l_offre>https://www.hipo.ro/locuri-de-munca/locuri_de_munca/269986/BMW-TechWorks-Romania/Senior-Generative-AI-Engineer</Lien_de_l_offre>
+    <Date_de_publication>2026-11-20</Date_de_publication>
+    <Titre_original>Senior Generative AI Engineer</Titre_original>
+    <Titre_en_anglais>Senior Generative AI Engineer</Titre_en_anglais>
+    <Entreprise>BMW TechWorks Romania</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>développement et optimisation d'applications d'IA générative ; évaluation de modèles, RAG et prompt engineering ; intégration et contrôle de la qualité des données ; expérimentation avec des LLM ; collaboration avec l'équipe plateforme IA ; partage d'expertise GenAI et ML avec les autres équipes</Activites_principales>
+    <Competences_techniques>IA générative ; RAG ; prompt engineering ; systèmes agentiques et orchestration multi-agents ; bases de données vectorielles ; embeddings ; ingestion et prétraitement des données ; pipelines de données ; MLOps ; tests unitaires</Competences_techniques>
+    <Technologies_et_outils>Python ; OpenAI API ; Anthropic API ; n8n ; Make ; Zapier ; Flowise ; CI/CD</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O02">
+    <Source>Qualysoft (Lever)</Source>
+    <Lien_de_l_offre>https://jobs.lever.co/qualysoft/0cf3b345-ca71-4028-9f9e-651ff6aee500</Lien_de_l_offre>
+    <Date_de_publication>2026-11-18</Date_de_publication>
+    <Titre_original>AI Engineer - Automotive</Titre_original>
+    <Titre_en_anglais>AI Engineer - Automotive</Titre_en_anglais>
+    <Entreprise>Qualysoft</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>7</Experience_minimale_annees>
+    <Activites_principales>architecture et développement d'applications d'IA générative ; mise en place de pipelines RAG de bout en bout ; conception du stockage de données pour l'IA (recherche vectorielle) ; expérimentation avec des LLM ; mise en place de bonnes pratiques GenAI (tests, observabilité, sécurité) ; collaboration avec l'équipe plateforme IA et les métiers</Activites_principales>
+    <Competences_techniques>IA générative ; RAG ; prompt engineering ; évaluation de modèles ; bases de données vectorielles ; embeddings ; ingestion et prétraitement des données ; garde-fous et sécurité des LLM ; MLOps ; tests logiciels</Competences_techniques>
+    <Technologies_et_outils>Python ; OpenAI API ; Anthropic API ; Azure OpenAI ; LangGraph ; Snowflake ; PostgreSQL ; CI/CD</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>remote</Mode_de_travail>
+  </offre>
+  <offre id="O03">
+    <Source>TransilvaniaHR (Career Page)</Source>
+    <Lien_de_l_offre>https://www.careers-page.com/transilvaniahr/job/5WWRV3Y5</Lien_de_l_offre>
+    <Date_de_publication>2026-11-14</Date_de_publication>
+    <Titre_original>AI Engineer (All Experience Levels Welcome)</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>TransilvaniaHR</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>0</Experience_minimale_annees>
+    <Activites_principales>développement et optimisation de modèles de ML et d'agents IA ; construction de solutions à base de LLM (RAG, embeddings, prompt engineering, évaluation) ; développement de systèmes agentiques ; prototypage rapide et preuves de concept ; intégration de modèles dans des applications ; collecte, nettoyage et analyse exploratoire des données ; présentation des résultats</Activites_principales>
+    <Competences_techniques>apprentissage automatique ; LLM ; RAG ; embeddings ; prompt engineering ; IA agentique ; analyse exploratoire de données ; préparation des données ; visualisation de données ; communication</Competences_techniques>
+    <Technologies_et_outils>Python ; SQL ; scikit-learn ; pandas ; NumPy ; LangChain ; LangGraph ; Git ; Jupyter Notebook ; Dataiku ; Snowflake ; Databricks ; Plotly ; Matplotlib ; Microsoft Copilot Studio</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O04">
+    <Source>appliedAI (Personio)</Source>
+    <Lien_de_l_offre>https://appliedai.jobs.personio.de/job/2028826</Lien_de_l_offre>
+    <Date_de_publication>2026-11-19</Date_de_publication>
+    <Titre_original>Generative AI Engineer</Titre_original>
+    <Titre_en_anglais>Generative AI Engineer</Titre_en_anglais>
+    <Entreprise>appliedAI</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>0</Experience_minimale_annees>
+    <Activites_principales>conception et mise en œuvre de solutions RAG, de workflows agentiques et de systèmes multi-agents ; développement de prototypes et de solutions d'IA en production ; déploiement et optimisation de LLM ; collaboration avec des experts IA et des partenaires</Activites_principales>
+    <Competences_techniques>IA générative ; LLM ; apprentissage profond ; RAG ; systèmes multi-agents ; architectures Transformer ; modèles d'embedding ; prompt engineering ; MLOps ; conteneurisation ; CI/CD</Competences_techniques>
+    <Technologies_et_outils>Python ; LangChain ; Haystack ; Azure PromptFlow ; LangGraph ; AutoGen ; crewAI ; Azure ; AWS ; GCP</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O05">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4493413480/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-21</Date_de_publication>
+    <Titre_original>AI Engineer Internship</Titre_original>
+    <Titre_en_anglais>AI Engineer Intern</Titre_en_anglais>
+    <Entreprise>IBM</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>0</Experience_minimale_annees>
+    <Activites_principales>soutien au développement d'applications et de services d'IA en Python ; contribution au développement backend et à l'intégration d'API ; développement de solutions basées sur MCP et de workflows d'IA ; collaboration avec les équipes produit, données et ingénierie ; découverte des copilotes IA et des outils internes</Activites_principales>
+    <Competences_techniques>programmation Python ; développement backend ; API REST ; apprentissage automatique ; apprentissage profond ; LLM ; RAG ; agents IA ; MCP ; prompt engineering ; esprit d'analyse</Competences_techniques>
+    <Technologies_et_outils>Python ; scikit-learn ; PyTorch ; TensorFlow ; Hugging Face Transformers ; SQL ; C++ ; bases de données vectorielles ; Docker ; Kubernetes ; AWS ; Azure ; GCP</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O06">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4453624130/</Lien_de_l_offre>
+    <Date_de_publication>2026-08-29</Date_de_publication>
+    <Titre_original>Artificial Intelligence Development Internship</Titre_original>
+    <Titre_en_anglais>Artificial Intelligence Development Internship</Titre_en_anglais>
+    <Entreprise>AQUASoft</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>0</Experience_minimale_annees>
+    <Activites_principales>travail sur des projets réels avec des équipes expérimentées ; optimisation de modèles génératifs ; data science, algorithmes et passage à l'échelle ; prototypage, conception et séances de brainstorming avec les clients ; tests et démonstrations ; mentorat individuel par des ingénieurs</Activites_principales>
+    <Competences_techniques>programmation ; bases de l'IA et du machine learning ; modèles génératifs ; data science ; algorithmique ; prototypage</Competences_techniques>
+    <Technologies_et_outils>GitHub</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O07">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494680770/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-28</Date_de_publication>
+    <Titre_original>AI Engineer</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>IBM</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>conception, construction et déploiement de systèmes d'IA basés sur des LLM et agentiques ; architecture de solutions multi-agents ; orchestration de workflows d'agents ; mise en œuvre d'une gouvernance avec humain dans la boucle ; application de pratiques MLOps et LLMOps</Activites_principales>
+    <Competences_techniques>architectures Transformer ; mécanismes d'attention ; pipelines d'entraînement de LLM ; architectures d'agents (ReAct, Reflexion) ; protocoles multi-agents (MCP, A2A) ; orchestration d'agents ; RAG ; bases de données vectorielles ; modèles d'embedding ; évaluation et observabilité des LLM ; garde-fous ; IA responsable ; MLOps ; LLMOps ; communication</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; Hugging Face Transformers ; TensorFlow ; LangChain ; LangGraph ; Semantic Kernel ; LlamaIndex ; Swarm ; CrewAI ; AutoGen ; IBM Cloud ; AWS ; Azure ; GCP ; Docker ; Kubernetes ; CI/CD</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O08">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4478291727/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-15</Date_de_publication>
+    <Titre_original>AI Engineer</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>Ubisoft</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>conception, construction et déploiement de prototypes, MVP et composants avec l'IA générative et agentique ; collaboration avec des équipes pluridisciplinaires ; collecte, nettoyage et analyse de jeux de données pour l'entraînement, le fine-tuning et l'évaluation ; tests et évaluation d'applications LLM ; automatisation CI/CD des processus LLM (RAG, évaluations, déploiement) ; documentation et partage de connaissances ; veille technologique</Activites_principales>
+    <Competences_techniques>IA générative ; IA agentique ; prompt engineering ; garde-fous ; chunking ; RAG ; appel de fonctions ; workflows agentiques ; évaluation de LLM (LLM-as-a-judge) ; apprentissage profond ; structures de données et algorithmes ; LLMOps ; API REST ; communication</Competences_techniques>
+    <Technologies_et_outils>Python ; JavaScript ; TensorFlow ; PyTorch ; FastAPI ; PostgreSQL ; MongoDB ; GitLab CI/CD ; AWS ; Azure</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O09">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494208477/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-26</Date_de_publication>
+    <Titre_original>AI Engineer (f/m/x)</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>Deutsche Bank</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>définition des besoins avec les parties prenantes ; conception d'applications LLM et d'agents IA (RAG, embeddings, recherche hybride, reranking, appel d'outils) ; architecture de solutions multi-agents (MCP) ; développement d'API, de microservices et d'intégrations événementielles ; pipelines d'ingestion et de transformation de données ; pipelines d'évaluation automatisés ; tests et contrôles de sécurité et d'IA responsable ; déploiement, supervision et support des services IA ; optimisation de la latence et des coûts ; mentorat d'ingénieurs juniors</Activites_principales>
+    <Competences_techniques>IA générative ; LLM ; agents IA ; systèmes multi-agents ; MCP ; RAG ; embeddings ; recherche hybride ; reranking ; prompt engineering ; évaluation de LLM ; observabilité ; garde-fous ; défense contre l'injection de prompts ; IA responsable ; apprentissage profond ; apprentissage par renforcement ; fine-tuning ; microservices ; systèmes événementiels ; pipelines de données ; tests automatisés ; conteneurisation ; CI/CD ; mentorat</Competences_techniques>
+    <Technologies_et_outils>Python ; Azure OpenAI ; Microsoft Foundry ; Vertex AI ; Gemini ; AWS Bedrock ; OpenAI API ; Anthropic API ; LangGraph ; LangChain ; Google Agent Development Kit ; Dialogflow ; SQL ; Git ; Docker ; Kubernetes ; Jenkins ; AWS ; Azure ; GCP ; GitHub Copilot</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O10">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4488178120/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-09</Date_de_publication>
+    <Titre_original>AI Engineer</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>NTU International A/S</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>conception, développement, test et déploiement d'applications logicielles, de plateformes numériques et de solutions d'IA ; développement et intégration d'API, de services backend, de bases de données et d'applications web ; développement d'outils d'IA avec des LLM, du RAG, des agents IA et des workflows multi-agents ; intégration de fonctionnalités d'IA dans des systèmes existants ; développement de prototypes et de preuves de concept ; appui aux évaluations de faisabilité technique et à l'architecture ; collaboration avec les équipes projet internationales</Activites_principales>
+    <Competences_techniques>développement logiciel ; LLM ; RAG ; agents IA ; workflows multi-agents ; intégration d'API d'IA ; développement d'applications web ; développement backend ; sécurité logicielle ; protection des données ; IA responsable ; résolution de problèmes ; autonomie</Competences_techniques>
+    <Technologies_et_outils>Python ; JavaScript ; TypeScript ; Git ; Docker ; cloud</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride ou remote</Mode_de_travail>
+  </offre>
+  <offre id="O11">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494373376/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-24</Date_de_publication>
+    <Titre_original>AI Engineer</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>Prime Engineering Romania</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>2</Experience_minimale_annees>
+    <Activites_principales>mise en œuvre et optimisation de solutions d'IA pour améliorer les processus de développement logiciel ; intégration d'outils d'IA générative et d'agents IA dans le cycle de développement (SDLC) ; automatisation des activités de développement (codage, tests, revues de code, documentation) ; configuration et optimisation d'outils d'IA, de prompts et de workflows ; exploration de technologies d'IA pour la productivité et la qualité du code ; collaboration avec les équipes techniques</Activites_principales>
+    <Competences_techniques>IA générative ; LLM ; agents IA ; workflows agentiques ; frameworks d'automatisation ; prompt engineering ; cycle de développement logiciel (SDLC) ; architecture logicielle ; génie logiciel</Competences_techniques>
+    <Technologies_et_outils>GitHub Copilot ; Claude Code ; Python ; JavaScript ; TypeScript</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O12">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4477973784/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-25</Date_de_publication>
+    <Titre_original>AI Engineer</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>Expleo Group</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>échange direct avec les clients pour clarifier les besoins ; compréhension des systèmes existants via la documentation et le code ; conception et implémentation de services backend, d'API, de flux de données et d'interfaces pour l'ingestion de documents ; intégration de services LLM avec retrieval, embeddings et workflows agentiques ; écriture de tests, débogage et revue de code ; évaluation des sorties d'IA, garde-fous et revue humaine ; déploiement, supervision et dépannage sur Azure</Activites_principales>
+    <Competences_techniques>génie logiciel ; développement backend ; API ; gestion des données ; gestion des erreurs ; tests ; débogage ; IA générative ; LLM ; RAG ; embeddings ; IA agentique ; prompt engineering ; gestion du contexte ; gestion des limites de débit ; optimisation coût et latence ; garde-fous ; développement assisté par IA ; DevOps ; développement frontend ; communication</Competences_techniques>
+    <Technologies_et_outils>Azure ; GitHub Copilot ; Codex ; Claude Code ; React ; TypeScript ; JavaScript</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O13">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4487129041/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-09</Date_de_publication>
+    <Titre_original>AI Engineer - AI &amp; Automation platform</Titre_original>
+    <Titre_en_anglais>AI Engineer - AI &amp; Automation platform</Titre_en_anglais>
+    <Entreprise>METRO.digital</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>livraison rapide de solutions d'IA métier en intégrant des modèles et des API cloud existants ; traduction des objectifs métier en solutions d'IA avec les squads, data scientists, architectes et ingénieurs full stack ; intégration de services d'IA Google Cloud et de modèles ML dans des microservices et des workflows ; conception, déploiement et supervision d'agents intelligents ; construction et maintenance de pipelines CI/CD ; rédaction de documentation (API, runbooks, schémas d'architecture), démonstrations et formations internes ; respect des politiques d'IA responsable</Activites_principales>
+    <Competences_techniques>développement sur GCP ; LLM tiers ; prompt engineering ; context engineering ; architecture microservices ; développement piloté par API ; architecture événementielle ; développement agentique ; prototypage rapide ; CI/CD ; IA responsable ; documentation</Competences_techniques>
+    <Technologies_et_outils>Python ; GCP ; Vertex AI ; Document AI ; BigQuery ML ; BigQuery ; Google Agent Development Kit ; OpenAI API ; Anthropic API ; Gemini ; Azure OpenAI ; Cloud Build ; GitHub Actions</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O14">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4438607944/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>AI / Machine Learning Engineer | Models That Guide Missions, Not Ads</Titre_original>
+    <Titre_en_anglais>AI / Machine Learning Engineer</Titre_en_anglais>
+    <Entreprise>Thales</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>2</Experience_minimale_annees>
+    <Activites_principales>développement de modèles de machine learning, de data science et d'IA appliquée sur des programmes opérationnels ; déploiement de modèles dans des systèmes en production ; collaboration avec la plateforme IA du groupe</Activites_principales>
+    <Competences_techniques>machine learning ; data science ; IA appliquée ; déploiement de modèles ; notions de MLOps ; notions de services de données cloud</Competences_techniques>
+    <Technologies_et_outils>Python ; SQL ; scikit-learn ; PyTorch ; TensorFlow</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O15">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4491501483/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>Artificial Intelligence Engineer</Titre_original>
+    <Titre_en_anglais>Artificial Intelligence Engineer</Titre_en_anglais>
+    <Entreprise>STREAMWIDE Romania</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>conception, fine-tuning et déploiement d'applications de machine learning et de LLM ; construction de pipelines de traitement de données, d'évaluation de modèles et de supervision ; intégration de services d'IA dans les IDE de développement ; construction de workflows agentiques, d'outils d'appel de fonctions et de systèmes de recherche vectorielle</Activites_principales>
+    <Competences_techniques>machine learning ; LLM open source ; fine-tuning de LLM ; RAG ; bases de données vectorielles ; API REST ; workflows agentiques ; appel de fonctions ; évaluation et supervision de modèles ; pipelines de données ; communication</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; Llama ; Qdrant ; Docker ; Kubernetes</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O16">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4478823026/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-26</Date_de_publication>
+    <Titre_original>Generative AI Engineer</Titre_original>
+    <Titre_en_anglais>Generative AI Engineer</Titre_en_anglais>
+    <Entreprise>Accenture Romania</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>formulation de problèmes réels en solutions d'IA et de ML efficaces et évolutives ; développement d'algorithmes, de modèles de ML et de systèmes de calcul ; conception de pipelines de données évolutifs pour l'entraînement et la production avec DevOps et MLOps ; adaptation de modèles de deep learning et d'IA générative selon les besoins métier (y compris edge et HPC) ; recherche et développement de nouveaux algorithmes et modèles d'IA ; prétraitement de données à grande échelle ; mise en place de mécanismes de stockage et de recherche pour les modèles et les connaissances ; justification de la valeur des approches de modélisation ; collaboration avec les équipes métier et techniques</Activites_principales>
+    <Competences_techniques>apprentissage automatique ; apprentissage profond ; IA générative ; LLM ; déploiement de modèles en production ; supervision et alerting ; MLOps ; DevOps ; pipelines de données ; informatique distribuée ; calcul haute performance ; déploiement cloud ; architecture des systèmes informatiques ; communication ; relation client</Competences_techniques>
+    <Technologies_et_outils>Python ; TensorFlow ; PyTorch ; C++ ; Java ; R ; SQL ; API LLM</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O17">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4489128362/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>AI Engineer (MCP &amp; AI Agents)</Titre_original>
+    <Titre_en_anglais>AI Engineer (MCP &amp; AI Agents)</Titre_en_anglais>
+    <Entreprise>Intellias</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>développement de serveurs et services MCP pour des applications locales ; exposition des capacités, données et opérations métier aux agents IA via des interfaces MCP sécurisées ; intégration des services MCP avec des API REST, des bases de données et des applications d'entreprise ; développement d'agents IA consommant des MCP locaux et globaux ; mise en œuvre d'instructions d'agents, d'appel d'outils, de logique de workflow et de garde-fous ; implémentation de l'authentification et de l'autorisation ; construction de composants d'intégration et d'outils MCP réutilisables ; tests de bout en bout des agents ; supervision des performances, de la fiabilité, de la latence et des coûts des agents ; automatisation des tests et CI/CD</Activites_principales>
+    <Competences_techniques>développement Python ; développement backend et intégration ; API REST ; applications LLM ; appel d'outils ; agents IA ; MCP ; authentification et autorisation (OAuth 2.0) ; SQL ; tests logiciels ; support en production ; CI/CD ; garde-fous</Competences_techniques>
+    <Technologies_et_outils>Python ; Azure ; OAuth 2.0 ; Microsoft Entra ID ; SQL ; Git ; Azure AI Foundry ; Azure OpenAI ; Copilot Studio ; Semantic Kernel ; LangGraph ; Azure Functions ; Azure API Management ; Power Automate</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O18">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4488034600/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-09</Date_de_publication>
+    <Titre_original>Senior AI Engineer / Technical Lead (Agentic AI &amp; MCP)</Titre_original>
+    <Titre_en_anglais>Senior AI Engineer / Technical Lead (Agentic AI &amp; MCP)</Titre_en_anglais>
+    <Entreprise>Intellias</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>pilotage de la découverte technique et traduction des cas d'usage métier en conceptions de solutions d'IA agentique ; conception de l'architecture des agents IA et de leurs interactions avec les services MCP locaux et globaux ; conception et développement de services MCP ; construction d'agents IA d'entreprise et de workflows agentiques ; intégration des agents avec plusieurs serveurs MCP, API et systèmes d'entreprise ; définition des instructions d'agents, de la logique de sélection d'outils, des workflows d'approbation et des garde-fous avec humain dans la boucle ; définition de patterns réutilisables et de standards d'ingénierie ; encadrement d'ingénieurs IA ; conformité sécurité, architecture et gouvernance de l'IA ; suivi de la qualité et des performances des agents ; collaboration avec les équipes globales</Activites_principales>
+    <Competences_techniques>Python ; applications LLM ; agents IA ; workflows agentiques ; API REST et intégrations d'entreprise ; appel d'outils ; MCP ; authentification et autorisation (OAuth 2.0) ; SQL ; CI/CD ; conception de solutions de production ; leadership technique ; gouvernance de l'IA ; évaluation et observabilité de l'IA ; garde-fous</Competences_techniques>
+    <Technologies_et_outils>Python ; Azure ; OAuth 2.0 ; Microsoft Entra ID ; SQL ; Git ; Azure AI Foundry ; Azure OpenAI ; Copilot Studio ; Power Automate ; Semantic Kernel ; LangGraph ; Azure Functions ; Azure API Management ; Azure Logic Apps</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O19">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4475548526/</Lien_de_l_offre>
+    <Date_de_publication>2026-10-30</Date_de_publication>
+    <Titre_original>Senior AI Data Science Engineer - 3 officedays/week</Titre_original>
+    <Titre_en_anglais>Senior AI Data Science Engineer</Titre_en_anglais>
+    <Entreprise>Luxoft</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>4</Experience_minimale_annees>
+    <Activites_principales>conception, construction et maintenance de workflows d'IA, de harnais d'évaluation et d'outils d'automatisation en Python ; travail avec des LLM, des agents IA, des pipelines de prompts, des embeddings et du RAG ; analyse de données structurées et non structurées ; création de jeux de données, de jeux de validation, de benchmarks et de métriques d'évaluation ; intégration d'outils d'IA aux processus métier, aux sources de données internes et aux workflows de développement ; amélioration de la fiabilité, de l'observabilité et de la répétabilité des sorties d'IA ; documentation des décisions techniques</Activites_principales>
+    <Competences_techniques>Python ; LLM ; agents IA ; prompt engineering ; embeddings ; RAG ; analyse de données ; évaluation de modèles ; conception d'expériences ; automatisation par l'IA ; bonnes pratiques de génie logiciel ; prototypage</Competences_techniques>
+    <Technologies_et_outils>Python ; Git ; Jupyter Notebook ; API LLM</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O20">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4487519320/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-26</Date_de_publication>
+    <Titre_original>Senior AI Engineer</Titre_original>
+    <Titre_en_anglais>Senior AI Engineer</Titre_en_anglais>
+    <Entreprise>Thales</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>conception et animation de programmes de formation pour des clients ingénieurs internationaux ; guidage des équipes techniques sur des workflows d'IA générative de niveau production ; présentations interactives et travaux pratiques sur des cas d'usage d'entreprise ; mise en place et gestion d'environnements sandbox cloud</Activites_principales>
+    <Competences_techniques>développement d'applications de production avec RAG, agents LLM et intégration d'outils (MCP) ; provisionnement d'environnements cloud ; formation technique ; communication ; conteneurisation pour l'IA ; stockage pour l'IA ; réseau pour l'IA ; conception de pipelines</Competences_techniques>
+    <Technologies_et_outils>JupyterHub ; machines virtuelles cloud</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O21">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4495329242/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-28</Date_de_publication>
+    <Titre_original>Sr. Machine Learning Engineer, Adobe Experience Platform</Titre_original>
+    <Titre_en_anglais>Sr. Machine Learning Engineer, Adobe Experience Platform</Titre_en_anglais>
+    <Entreprise>Adobe</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>développement de méthodes de scoring (exactitude, pertinence, complétude, ancrage, suivi d'instructions, réussite des tâches) ; construction d'évaluateurs automatisés (scoring par rubriques, LLM-as-a-judge, modèles supervisés, contrôles déterministes) ; entraînement et calibration de modèles de scoring à partir d'exemples annotés ; conception de jeux de données et de benchmarks d'évaluation ; rédaction de guides d'annotation et de rubriques ; validation des scores automatiques par rapport aux jugements humains ; conception d'expériences reproductibles comparant modèles, prompts et configurations d'agents ; évaluation du comportement des agents ; construction de pipelines de scoring et de tests de régression ; analyse des échecs d'évaluation</Activites_principales>
+    <Competences_techniques>évaluation de modèles ; LLM-as-a-judge ; évaluation d'agents IA ; apprentissage supervisé ; classification et ranking ; statistiques et plan d'expériences ; conception de jeux de données et de benchmarks ; conception de prompts ; systèmes distribués ; infrastructure cloud ; infrastructure de données streaming ou NoSQL ; observabilité ; communication</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; scikit-learn ; pandas ; NumPy ; SciPy ; AWS ; Azure ; Kafka ; Cassandra ; HBase ; SQL ; Databricks ; Spark ; MLflow</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O22">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494918155/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-25</Date_de_publication>
+    <Titre_original>Python Engineer (AI Focus)</Titre_original>
+    <Titre_en_anglais>Python Engineer (AI Focus)</Titre_en_anglais>
+    <Entreprise>Stefanini EMEA</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>traduction des exigences priorisées en tâches d'implémentation ; construction, test et maintenance d'intégrations et d'automatisations de workflows AppSec basées sur l'IA ; intégration de composants LLM aux services existants avec validation des sorties structurées et routage des actions autorisées ; usage d'outils de développement assistés par IA pour générer, expliquer, refactorer et tester le code ; contribution à des initiatives de revue de code de sécurité assistée par IA et de vérification des correctifs ; création de tests automatisés et de cas d'évaluation ; contribution au CI/CD et à l'instrumentation opérationnelle ; documentation, runbooks et notes de version</Activites_principales>
+    <Competences_techniques>développement logiciel ; Python ; intégration de LLM ; validation des sorties structurées ; développement d'API et d'intégrations ; stockage de données ; conception de systèmes ; automatisation de workflows de sécurité ; tests automatisés ; revue de code ; CI/CD ; développement assisté par IA ; sécurité du code ; traçabilité ; gestion des échecs ; documentation</Competences_techniques>
+    <Technologies_et_outils>Python ; Jira ; Slack ; GitLab ; Git</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O23">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4482474188/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-23</Date_de_publication>
+    <Titre_original>AI Cybersecurity Engineer</Titre_original>
+    <Titre_en_anglais>AI Cybersecurity Engineer</Titre_en_anglais>
+    <Entreprise>RevelSI</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>2</Experience_minimale_annees>
+    <Activites_principales>recherche et mise en œuvre de techniques de prompting de niveau entreprise (Chain-of-Thought, Tree-of-Thought) ; collaboration avec les équipes pluridisciplinaires pour traduire prototypes et résultats expérimentaux en cas d'usage ; passerelle entre exploration de recherche et implémentation pratique de l'IA ; appui à la conception de systèmes agentiques multi-agents ; définition de bonnes pratiques et de standards de conception d'applications d'IA ; déploiement et gestion d'infrastructure de production pour applications IA/ML ; benchmarks réguliers, analyses statistiques et présentation des résultats ; développement d'outils internes d'automatisation des tests, du fuzzing et de l'analyse de logs ; suivi et analyse des menaces émergentes sur l'IA et les LLM</Activites_principales>
+    <Competences_techniques>LLM ; prompt engineering ; apprentissage en contexte ; RAG ; sécurité de l'IA ; injection de prompts ; jailbreaks ; empoisonnement de RAG ; systèmes multi-agents ; benchmarks et analyse statistique ; sécurité cloud ; API HTTP, gRPC et GraphQL</Competences_techniques>
+    <Technologies_et_outils>Python ; Bash ; PowerShell ; Go ; Azure OpenAI ; AWS Bedrock ; Azure ; AWS ; GraphQL</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O24">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4434137610/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-23</Date_de_publication>
+    <Titre_original>AI Development Lead / Lead AI Platform Engineer</Titre_original>
+    <Titre_en_anglais>AI Development Lead / Lead AI Platform Engineer</Titre_en_anglais>
+    <Entreprise>Lenovo</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>encadrement d'une équipe de développeurs IA pour livrer des plateformes et solutions d'IA évolutives ; conception et développement de solutions d'IA agentique ; construction d'architectures d'IA de bout en bout (moteurs d'inférence, garde-fous, interfaces utilisateur) ; développement et déploiement de systèmes multi-agents avec LLM, SLM et VLM ; intégration de solutions d'IA dans des systèmes existants (sur site et edge) ; évaluation et mise en œuvre d'outils d'IA ; sécurité et conformité (chiffrement, contrôle d'accès, évaluation de vulnérabilités) ; maintien des standards de développement</Activites_principales>
+    <Competences_techniques>IA générative ; LLM ; SLM ; VLM ; systèmes multi-agents ; architecture d'IA de bout en bout ; garde-fous ; MLOps ; LLMOps ; AIOps ; CI/CD ; conteneurisation et passage à l'échelle ; leadership technique ; communication ; sécurité</Competences_techniques>
+    <Technologies_et_outils>Python ; React ; Kubernetes ; Jenkins ; GitLab ; CUDA ; TensorRT ; NVIDIA AI Enterprise ; OpenAI API ; Anthropic API ; Llama ; Hugging Face Transformers ; AWS Bedrock</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O25">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4469815067/</Lien_de_l_offre>
+    <Date_de_publication>2026-09-30</Date_de_publication>
+    <Titre_original>Senior AI Product Engineer</Titre_original>
+    <Titre_en_anglais>Senior AI Product Engineer</Titre_en_anglais>
+    <Entreprise>iSpeedToLead</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>identification de problèmes produit et opérationnels à forte valeur avec les utilisateurs et les responsables métier ; conception et livraison de fonctionnalités d'IA et d'automatisations internes ; construction d'agents et de workflows utilisant outils, API, bases de données, appels, SMS et e-mails avec approbation humaine ; création de la couche de contexte autour des modèles (instructions, retrieval, mémoire, sorties structurées, outils, permissions) ; construction d'automatisations événementielles et planifiées fiables ; création de jeux de données et de contrôles d'évaluation automatisés ; investigation des pannes en production ; création de composants réutilisables ; responsabilité de l'architecture, de la qualité et de la sécurité</Activites_principales>
+    <Competences_techniques>production de logiciels de bout en bout ; développement backend (API, bases de données, authentification, tests, déploiement) ; fonctionnalités LLM ; sorties structurées ; appel d'outils ; RAG ; context engineering ; workflows agentiques ; automatisation événementielle (webhooks, files d'attente, retries, idempotence) ; évaluation de l'IA ; supervision ; propriété produit ; agents de codage IA</Competences_techniques>
+    <Technologies_et_outils>Python ; TypeScript ; Claude Code ; Codex ; Cursor ; MCP ; LangGraph ; Temporal ; n8n ; Docker ; CI/CD</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>remote</Mode_de_travail>
+  </offre>
+  <offre id="O26">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4472156712/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-23</Date_de_publication>
+    <Titre_original>Senior AI Solution Engineer (gn) - Location Bucharest</Titre_original>
+    <Titre_en_anglais>Senior AI Solution Engineer</Titre_en_anglais>
+    <Entreprise>DKV Mobility</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>4</Experience_minimale_annees>
+    <Activites_principales>conception, développement et mise en œuvre de solutions d'IA avec les architectes et ingénieurs IA ; construction et maintenance d'une infrastructure de plateforme d'IA évolutive et sécurisée ; traduction des besoins métier en solutions d'IA fonctionnelles ; développement et maintenance d'intégrations entre la plateforme d'IA (IA conversationnelle) et les systèmes internes ; création de démonstrations et de preuves de concept ; expertise technique sur la plateforme d'IA agentique</Activites_principales>
+    <Competences_techniques>LLM ; RAG ; serveurs MCP ; IA agentique ; conception et déploiement de solutions d'IA ; plateformes d'IA cloud ; plateformes d'IA conversationnelle ; DevOps ; développement de microservices ; développement logiciel agile</Competences_techniques>
+    <Technologies_et_outils>Azure AI Foundry ; Cognigy ; Azure DevOps ; Python ; Java ; TypeScript ; Flask ; Django ; Spring</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O27">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4486834262/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-09</Date_de_publication>
+    <Titre_original>Senior Agentic AI Engineer / Tech Lead</Titre_original>
+    <Titre_en_anglais>Senior Agentic AI Engineer / Tech Lead</Titre_en_anglais>
+    <Entreprise>SCC Services Romania</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>6</Experience_minimale_annees>
+    <Activites_principales>construction et amélioration d'agents IA pour la transformation de la gestion et de la livraison de services ; conception d'architecture et de solutions avec les architectes pour chaque client ; essais de nouvelles technologies d'agents en preuves de concept ; autorité technique sur les standards d'ingénierie, les patterns et les revues ; encadrement d'ingénieurs et discussions techniques avec les clients ; construction du noyau produit partagé sur Microsoft Foundry et Azure et des automatisations associées ; interopérabilité avec les plateformes d'IA des clients via MCP, A2A et API REST ; qualité des agents (jeux de tests d'évaluation, tests de régression, traçage) ; intégrations avec ServiceNow et Dynamics 365 ; pipeline d'ingénierie (Bicep, Azure DevOps, Copilot Studio) ; sécurité intégrée ; supervision des agents et réponse technique aux incidents</Activites_principales>
+    <Competences_techniques>conception de solutions sur Azure ; agents IA et applications LLM ; appel d'outils ; retrieval ; évaluation de l'IA ; sécurité et coûts de l'IA ; conception de solutions pour clients d'entreprise ; services d'intégration, d'automatisation et d'identité Azure ; infrastructure as code ; pipelines de déploiement ; MCP ; A2A ; frameworks d'agents ; plateformes d'IA conversationnelle ; leadership technique</Competences_techniques>
+    <Technologies_et_outils>Microsoft Foundry ; Azure OpenAI ; Azure Functions ; Azure API Management ; Azure Service Bus ; Azure Event Hubs ; Azure Automation ; Azure Key Vault ; Application Insights ; Microsoft Entra ID ; Microsoft Graph ; Bicep ; Azure DevOps ; LangChain ; LangGraph ; OpenAI Agents SDK ; Google Agent Development Kit ; Copilot Studio ; ServiceNow ; Microsoft Dynamics 365</Technologies_et_outils>
+    <Certifications>Microsoft Azure AI Apps and Agents Developer ; Microsoft Azure AI Cloud Developer ; Microsoft DevOps Engineer ; Microsoft Azure Solutions Architect</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O28">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4445010405/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>AI Developer</Titre_original>
+    <Titre_en_anglais>AI Developer</Titre_en_anglais>
+    <Entreprise>Arcadis</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>2</Experience_minimale_annees>
+    <Activites_principales>développement, test et déploiement d'applications d'IA, de copilotes, d'agents et de solutions d'automatisation ; construction de solutions avec Azure AI Foundry, Azure OpenAI, Copilot Studio et Power Platform ; développement d'intégrations entre solutions d'IA et systèmes d'entreprise (API, outils MCP, connecteurs personnalisés) ; création de composants et de patterns réutilisables ; mise en œuvre de RAG, de prompt engineering, d'ingestion de documents et de recherche de connaissances ; preuves de concept et pilotes ; participation aux processus agiles ; documentation ; respect des standards de sécurité, de confidentialité et d'IA responsable</Activites_principales>
+    <Competences_techniques>développement logiciel ; automatisation ; intégration d'API et de services web ; IA générative ; RAG ; prompt engineering ; agents IA ; MCP ; IA responsable ; sécurité et conformité ; méthodes agiles ; documentation</Competences_techniques>
+    <Technologies_et_outils>Python ; C# ; JavaScript ; TypeScript ; Azure AI Foundry ; Azure OpenAI ; Copilot Studio ; Power Platform ; Azure</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O29">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4469585343/</Lien_de_l_offre>
+    <Date_de_publication>2026-09-30</Date_de_publication>
+    <Titre_original>AI Engineer – Copilot, Bot &amp; Automation</Titre_original>
+    <Titre_en_anglais>AI Engineer – Copilot, Bot &amp; Automation</Titre_en_anglais>
+    <Entreprise>CleanMax</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>conception et développement de bots, copilotes, agents IA et assistants virtuels ; construction d'applications d'IA d'entreprise avec OpenAI / Azure OpenAI, NLP, prompt engineering et RAG ; développement et déploiement de bots et d'applications sur Microsoft Teams et Azure ; développement de solutions d'automatisation de workflows avec Power Apps, Power Automate, SharePoint et SQL ; création de solutions d'IA conversationnelle avec recherche sémantique ; intégration d'applications d'entreprise via API REST, Graph API et webhooks ; mise en œuvre de l'authentification, du RBAC et du SSO ; collaboration avec les parties prenantes ; documentation technique</Activites_principales>
+    <Competences_techniques>IA générative ; architecture d'IA générative ; orchestration d'IA ; agents IA ; IA conversationnelle ; prompt engineering ; RAG ; recherche sémantique ; intégration et optimisation de LLM ; NLP ; gouvernance de l'IA ; IA responsable ; automatisation de workflows ; API REST ; sécurité (authentification, RBAC, SSO) ; bases de données SQL</Competences_techniques>
+    <Technologies_et_outils>Python ; JavaScript ; TypeScript ; HTML/CSS ; Azure OpenAI ; OpenAI API ; Anthropic API ; Gemini ; Microsoft 365 ; Copilot Studio ; Power Apps ; Power Automate ; SharePoint Online ; Microsoft Teams ; Microsoft Graph ; Dataverse ; SQL Server ; MySQL ; Azure App Service ; Azure Functions ; Azure Bot Service ; Azure Logic Apps ; Microsoft Entra ID ; LangChain ; Semantic Kernel ; Docker ; Kubernetes ; Redis ; GitHub ; Azure DevOps</Technologies_et_outils>
+    <Certifications>Microsoft Power Platform Developer Associate ; Microsoft Azure AI Engineer Associate ; Microsoft Azure Developer Associate ; Microsoft 365 Fundamentals</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O30">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4493020132/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-23</Date_de_publication>
+    <Titre_original>Data Scientist/AI Engineer (Hybrid)</Titre_original>
+    <Titre_en_anglais>Data Scientist/AI Engineer</Titre_en_anglais>
+    <Entreprise>Inetum</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>analyse et exploration de données annotées et de production ; contrôle qualité de premier niveau des jeux de données annotés ; préparation, entraînement, évaluation et amélioration de solutions d'extraction pour de nouveaux types de documents ; construction de composants d'extraction avec calcul de score de confiance ; investigation des valeurs en échec et mise à jour des règles, prompts ou données ; calcul et interprétation de métriques de qualité ; optimisation de prompts pour l'OCR, la compréhension de documents et le traitement par IA générative ; développement d'outils analytiques en Python ; documentation ; support des exécutions en production ; intégration de nouveaux pays et types de documents</Activites_principales>
+    <Competences_techniques>data science ; apprentissage automatique ; analyse statistique ; évaluation quantitative et conception d'expériences ; qualité des données ; métriques d'évaluation de modèles ; analyse d'erreurs ; OCR ; IA documentaire ; extraction d'information ; prompt engineering ; interprétabilité des modèles ; méthodes agiles ; communication</Competences_techniques>
+    <Technologies_et_outils>Python ; SQL ; Git ; CI/CD ; Jira ; Power BI ; Tableau</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O31">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494520979/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-29</Date_de_publication>
+    <Titre_original>Software Engineer - CharlotteAI Platform, Bucharest (Hybrid)</Titre_original>
+    <Titre_en_anglais>Software Engineer - CharlotteAI Platform</Titre_en_anglais>
+    <Entreprise>CrowdStrike</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>implémentation de services cloud évolutifs en Go ; construction et exploitation d'intégrations LLM en production (prompt engineering, gestion du contexte, workflows agentiques multi-étapes) ; contribution à des systèmes d'agents autonomes ; construction de composants de plateforme réutilisables pour des cas d'usage GenAI et agentiques ; développement et exploitation de déploiements de LLM dans le cloud et sur site ; création d'intégrations avec des systèmes d'entreprise internes ; construction de pipelines de traitement de données pour le RAG ; recueil des besoins auprès des utilisateurs internes ; responsabilité des fonctionnalités jusqu'au déploiement, astreintes incluses</Activites_principales>
+    <Competences_techniques>ingénierie logicielle ; intégration de LLM ; conception de prompts ; gestion de la fenêtre de contexte ; RAG ; appel d'outils ; évaluation des sorties de modèles ; architectures cloud-native et microservices ; exploitation de services en production ; CI/CD ; supervision ; concurrence et traitement parallèle ; files de messages et architectures événementielles ; conception d'API ; revue de code et tests ; débogage ; communication</Competences_techniques>
+    <Technologies_et_outils>Go ; AWS ; S3 ; AWS Bedrock ; SageMaker ; RDS ; Kubernetes ; Grafana ; Prometheus</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O32">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4479336659/</Lien_de_l_offre>
+    <Date_de_publication>2026-10-30</Date_de_publication>
+    <Titre_original>CUDA / AI Engineer</Titre_original>
+    <Titre_en_anglais>CUDA / AI Engineer</Titre_en_anglais>
+    <Entreprise>MWDN</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>investigation et optimisation des performances d'inférence de LLM sur des GPU modernes ; travail avec des frameworks d'inférence et de serving (vLLM, SGLang, TensorRT-LLM) ; analyse de l'exécution GPU, des accès mémoire, des performances des kernels et des goulots d'étranglement ; développement, optimisation et débogage de kernels CUDA et d'opérations GPU de bas niveau ; exploration d'optimisations pour la multiplication matricielle, les mécanismes d'attention et les couches de réseaux de neurones ; benchmark de la latence, du débit et de l'utilisation GPU</Activites_principales>
+    <Competences_techniques>programmation CUDA et GPU ; architecture GPU ; optimisation des performances ; inférence de LLM ; calcul haute performance ; débogage de problèmes de performance ; benchmarking ; optimisation de kernels</Competences_techniques>
+    <Technologies_et_outils>CUDA ; vLLM ; SGLang ; TensorRT-LLM ; Triton ; FlashAttention ; PyTorch</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O33">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4488939471/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>Machine Learning Engineer</Titre_original>
+    <Titre_en_anglais>Machine Learning Engineer</Titre_en_anglais>
+    <Entreprise>Ipsos</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>conception, construction et maintenance des API backend (FastAPI) reliant le frontend React aux pipelines ML asynchrones ; développement de fonctionnalités du frontend React (tableaux de bord pour concevoir des expériences ML et visualiser des métriques de données synthétiques) ; construction de pipelines ETL/ELT à haut débit alimentant les workflows d'entraînement et d'inférence Kubeflow ; construction des pipelines de données pour les jumeaux numériques LLM (découpage, génération d'embeddings, indexation vectorielle) ; optimisation des lectures et écritures de données des modèles PyTorch ; application de contrats de données stricts et de validation de schéma</Activites_principales>
+    <Competences_techniques>conception d'API REST ; développement backend ; développement frontend ; workloads asynchrones ; infrastructure as code ; CI/CD ; entrepôts de données cloud ; orchestration de pipelines ; MLOps ; cycle de vie des données pour le ML ; données non structurées ; bases de données vectorielles ; RAG ; contrats de données et validation</Competences_techniques>
+    <Technologies_et_outils>Python ; FastAPI ; React ; TypeScript ; Git ; Docker ; GCP ; BigQuery ; Cloud Storage ; Apache Airflow ; dbt ; Kubeflow ; Vertex AI ; Celery ; RabbitMQ ; Pinecone ; Weaviate ; LangChain ; LlamaIndex ; Pydantic ; Great Expectations ; PyTorch ; Apache Parquet</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O34">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494647244/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-24</Date_de_publication>
+    <Titre_original>AI Engineer – Generative AI &amp; LLM</Titre_original>
+    <Titre_en_anglais>AI Engineer – Generative AI &amp; LLM</Titre_en_anglais>
+    <Entreprise>CCN Altyapı Yatırımları ve İnşaat A.Ş.</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>conception et développement d'applications et de services d'IA ; intégration de l'IA générative et des LLM dans les produits existants ; développement d'assistants intelligents, de chatbots et d'agents IA ; conception et mise en œuvre d'architectures RAG ; développement d'automatisations basées sur l'IA, d'analytique prédictive et d'aide à la décision ; évaluation, optimisation et déploiement de modèles d'IA en production ; garantie de la fiabilité, de la sécurité et de l'évolutivité des applications d'IA ; veille technologique et preuves de concept ; contribution à des projets de R&amp;D en IA</Activites_principales>
+    <Competences_techniques>développement d'applications d'IA générative ; LLM ; prompt engineering ; embeddings ; bases de données vectorielles ; RAG ; intégration de services d'IA ; API REST ; apprentissage automatique ; apprentissage profond ; agents IA ; systèmes multi-agents ; fine-tuning ; déploiement local de LLM ; NLP ; vision par ordinateur ; traitement de documents ; MLOps ; sécurité de l'IA ; protection des données ; IA responsable</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; TensorFlow ; scikit-learn ; OpenAI API ; Azure OpenAI ; Anthropic API ; LangChain ; LlamaIndex ; Docker ; cloud</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O35">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4462276076/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>Senior AI Engineer</Titre_original>
+    <Titre_en_anglais>Senior AI Engineer</Titre_en_anglais>
+    <Entreprise>Airbus Defence and Space</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>évaluation de la faisabilité technique et conversion des besoins clients en architectures logicielles résilientes ; conception d'architectures microservices sécurisées et d'endpoints REST/FastAPI évolutifs pour le serving de modèles d'IA ; construction de systèmes agentiques autonomes avec usage d'outils personnalisés et de pipelines d'IA générative multimodale ; conseil technique et mentorat d'ingénieurs juniors et confirmés ; gestion de déploiements Kubernetes et construction de pipelines CI/CD ; optimisation de l'utilisation du matériel (GPU, mémoire, CUDA) pour l'inférence ; veille technologique</Activites_principales>
+    <Competences_techniques>génie logiciel ; principes de l'IA ; apprentissage profond ; conception orientée objet (SOLID) ; API JSON sécurisées ; orchestration multi-agents ; RAG en production ; métriques d'évaluation de la récupération et de la génération ; prompt engineering à grande échelle ; NLP ; vision par ordinateur ; orchestration de conteneurs ; infrastructure cloud-native ; mentorat</Competences_techniques>
+    <Technologies_et_outils>Python ; TensorFlow ; PyTorch ; LangChain ; Google Agent Development Kit ; vLLM ; Qdrant ; Milvus ; OpenShift ; Docker ; Podman ; Helm ; Kubernetes ; FastAPI ; CUDA ; TensorRT ; Triton</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O36">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4482893498/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-16</Date_de_publication>
+    <Titre_original>Artificial Intelligence Specialist</Titre_original>
+    <Titre_en_anglais>Artificial Intelligence Specialist</Titre_en_anglais>
+    <Entreprise>SEGULA Technologies</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>Non précisé</Experience_minimale_annees>
+    <Activites_principales>conception, développement et mise en œuvre d'agents IA et de solutions d'automatisation intelligente ; analyse et traitement de données pour l'aide à la décision ; développement de méthodologies basées sur l'IA pour améliorer les workflows d'ingénierie ; intégration d'outils et de modèles d'IA dans les systèmes existants ; évaluation des performances des solutions d'IA et identification d'optimisations ; collaboration avec les équipes d'ingénierie et de digitalisation</Activites_principales>
+    <Competences_techniques>développement d'agents IA ; analyse de données ; méthodologies d'IA ; automatisation intelligente ; apprentissage automatique ; esprit d'analyse ; travail en équipe pluridisciplinaire</Competences_techniques>
+    <Technologies_et_outils>Python</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O37">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4469479962/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-25</Date_de_publication>
+    <Titre_original>Lead AI Engineer</Titre_original>
+    <Titre_en_anglais>Lead AI Engineer</Titre_en_anglais>
+    <Entreprise>PwC Romania</Entreprise>
+    <Pays>Roumanie</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>6</Experience_minimale_annees>
+    <Activites_principales>pilotage de la conception technique et de l'implémentation d'agents, de services RAG, d'intégrations d'outils et d'orchestration de modèles ; établissement de standards de code, de test, d'évaluation, de revue et de documentation ; décomposition de l'architecture en travaux d'ingénierie et appui à l'estimation et à la planification ; coaching des ingénieurs et revue de code ; conception de suites d'évaluation (qualité, sécurité, fiabilité, latence, coût) ; durcissement des solutions pour la production avec les architectes et le MLOps ; contribution aux propositions et ateliers clients</Activites_principales>
+    <Competences_techniques>ingénierie d'API ; frameworks d'agents et de LLM ; orchestration graph-based et code-first (état, mémoire, checkpoints, appel d'outils, retries, idempotence, validation humaine) ; RAG ; sorties structurées ; prompt et context engineering ; embeddings ; recherche vectorielle ou hybride ; reranking ; graphes de connaissances ; évaluation de la récupération ; intégration d'agents avec les systèmes d'entreprise ; évaluation automatisée et observabilité ; tests ; sécurité du code ; CI/CD ; déploiement conteneurisé ; systèmes distribués ; leadership d'équipes agiles</Competences_techniques>
+    <Technologies_et_outils>Python ; LangChain ; LangGraph ; Microsoft Agent Framework ; Semantic Kernel ; OpenAI Agents SDK ; AutoGen ; CrewAI ; MCP ; LangSmith ; MLflow ; Langfuse ; OpenTelemetry ; pytest ; REST ; GraphQL</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>Non précisé</Mode_de_travail>
+  </offre>
+  <offre id="O38">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4491823410/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-24</Date_de_publication>
+    <Titre_original>AI Engineer - LLM &amp; Agents</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>Mistral AI</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>conception et entraînement de modèles de langage de grande taille ; développement de systèmes agentiques et d'appel d'outils ; optimisation de l'inférence et de la latence ; évaluation des performances sur des benchmarks internes et publics ; collaboration avec les équipes de recherche et produit</Activites_principales>
+    <Competences_techniques>LLM ; architectures Transformer ; apprentissage profond ; systèmes agentiques ; optimisation de l'inférence ; calcul distribué ; évaluation de modèles</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; CUDA ; vLLM ; Triton ; Git ; Linux</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 7 - Second cycle – Master</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:exactMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>présentiel</Mode_de_travail>
+  </offre>
+  <offre id="O39">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4489451203/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-20</Date_de_publication>
+    <Titre_original>Machine Learning / AI Engineer</Titre_original>
+    <Titre_en_anglais>Machine Learning / AI Engineer</Titre_en_anglais>
+    <Entreprise>Hugging Face</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>développement et maintenance de bibliothèques open source pour les LLM et modèles multimodaux ; intégration de pipelines d'entraînement et d'inférence ; optimisation de modèles sur GPU ; rédaction de documentation technique et collaboration avec la communauté</Activites_principales>
+    <Competences_techniques>apprentissage profond ; NLP ; modèles multimodaux ; fine-tuning ; quantification de modèles ; développement open source</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; Hugging Face Transformers ; Diffusers ; Safetensors ; Git ; Docker</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:exactMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>remote</Mode_de_travail>
+  </offre>
+  <offre id="O40">
+    <Source>Welcome to the Jungle</Source>
+    <Lien_de_l_offre>https://www.welcometothejungle.com/fr/companies/dataiku/jobs/ai-solutions-engineer_paris</Lien_de_l_offre>
+    <Date_de_publication>2026-11-18</Date_de_publication>
+    <Titre_original>AI Solutions Engineer</Titre_original>
+    <Titre_en_anglais>AI Solutions Engineer</Titre_en_anglais>
+    <Entreprise>Dataiku</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>conception d'architectures d'IA générative et de pipelines RAG pour des clients grands comptes ; intégration d'agents IA et de garde-fous dans les workflows d'entreprise ; accompagnement technique avant-vente et déploiement en production</Activites_principales>
+    <Competences_techniques>IA générative ; RAG ; agents IA ; MLOps ; gouvernance de l'IA ; architecture cloud ; relation client</Competences_techniques>
+    <Technologies_et_outils>Python ; Dataiku ; OpenAI API ; Azure OpenAI ; AWS Bedrock ; LangChain ; SQL ; Docker</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O41">
+    <Source>Welcome to the Jungle</Source>
+    <Lien_de_l_offre>https://www.welcometothejungle.com/fr/companies/doctolib/jobs/ai-engineer_paris</Lien_de_l_offre>
+    <Date_de_publication>2026-11-22</Date_de_publication>
+    <Titre_original>AI Engineer - Clinical &amp; Product AI</Titre_original>
+    <Titre_en_anglais>AI Engineer</Titre_en_anglais>
+    <Entreprise>Doctolib</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>2</Experience_minimale_annees>
+    <Activites_principales>développement de fonctionnalités d'assistance médicale basées sur les LLM ; mise en place de pipelines de traitement du langage naturel et de synthèse vocale ; évaluation de la fiabilité et de la sécurité des modèles ; déploiement sur infrastructure cloud</Activites_principales>
+    <Competences_techniques>NLP ; LLM ; RAG ; évaluation de modèles ; sécurité des données de santé ; développement backend ; CI/CD</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; FastAPI ; PostgreSQL ; AWS ; Docker ; Kubernetes</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O42">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4492104891/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-25</Date_de_publication>
+    <Titre_original>Junior AI Engineer (H/F)</Titre_original>
+    <Titre_en_anglais>Junior AI Engineer</Titre_en_anglais>
+    <Entreprise>Capgemini Invent</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>0</Experience_minimale_annees>
+    <Activites_principales>développement de prototypes et de preuves de concept en IA générative ; construction de pipelines RAG et d'agents conversationnels ; collecte et préparation des données ; participation aux ateliers clients et rédaction de documentation technique</Activites_principales>
+    <Competences_techniques>IA générative ; LLM ; RAG ; prompt engineering ; traitement de données ; méthodes agiles</Competences_techniques>
+    <Technologies_et_outils>Python ; LangChain ; Azure OpenAI ; scikit-learn ; SQL ; Git</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O43">
+    <Source>Welcome to the Jungle</Source>
+    <Lien_de_l_offre>https://www.welcometothejungle.com/fr/companies/qonto/jobs/generative-ai-engineer_paris</Lien_de_l_offre>
+    <Date_de_publication>2026-11-19</Date_de_publication>
+    <Titre_original>Generative AI Product Engineer</Titre_original>
+    <Titre_en_anglais>Generative AI Product Engineer</Titre_en_anglais>
+    <Entreprise>Qonto</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>4</Experience_minimale_annees>
+    <Activites_principales>conception et déploiement d'agents d'automatisation financière et de support client ; mise en œuvre de recherche sémantique et d'orchestration multi-agents ; suivi des métriques de qualité, de coût et de latence en production</Activites_principales>
+    <Competences_techniques>IA générative ; systèmes multi-agents ; recherche vectorielle ; évaluation automatisée ; ingénierie d'API ; observabilité</Competences_techniques>
+    <Technologies_et_outils>Python ; OpenAI API ; Anthropic API ; LangGraph ; FastAPI ; PostgreSQL ; AWS ; Docker</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O44">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4486019284/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-14</Date_de_publication>
+    <Titre_original>Stage - Ingénieur IA Générative &amp; NLP (H/F)</Titre_original>
+    <Titre_en_anglais>Generative AI &amp; NLP Intern</Titre_en_anglais>
+    <Entreprise>Orange Innovation</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>0</Experience_minimale_annees>
+    <Activites_principales>expérimentation sur des modèles de langage open source et des architectures RAG ; développement d'outils d'évaluation automatique des réponses générées ; rédaction de rapports d'expérimentation et présentation des résultats</Activites_principales>
+    <Competences_techniques>NLP ; LLM ; RAG ; prompt engineering ; évaluation de modèles ; prototypage</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; Hugging Face Transformers ; LangChain ; Jupyter Notebook ; Git</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O45">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4493881209/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-26</Date_de_publication>
+    <Titre_original>Senior NLP &amp; LLM Engineer (m/f/d)</Titre_original>
+    <Titre_en_anglais>Senior NLP &amp; LLM Engineer</Titre_en_anglais>
+    <Entreprise>DeepL</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>entraînement, alignement et évaluation de grands modèles de langage multilingues ; optimisation de pipelines d'entraînement distribué sur clusters GPU ; amélioration de la qualité de traduction et de génération ; collaboration étroite avec les équipes d'infrastructure</Activites_principales>
+    <Competences_techniques>NLP ; LLM ; entraînement distribué ; RLHF et alignement ; architectures Transformer ; optimisation GPU</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; CUDA ; DeepSpeed ; Kubernetes ; Linux ; Git</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 7 - Second cycle – Master</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:exactMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>remote</Mode_de_travail>
+  </offre>
+  <offre id="O46">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4490456712/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-21</Date_de_publication>
+    <Titre_original>AI Platform &amp; MLOps Engineer (m/f/d)</Titre_original>
+    <Titre_en_anglais>AI Platform &amp; MLOps Engineer</Titre_en_anglais>
+    <Entreprise>SAP SE</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>conception et exploitation de composants de plateforme pour le déploiement de modèles d'IA générative ; automatisation des pipelines CI/CD et de supervision ; mise en place de contrôles de sécurité et de gouvernance des modèles</Activites_principales>
+    <Competences_techniques>MLOps ; LLMOps ; orchestration de conteneurs ; architecture cloud ; CI/CD ; sécurité de l'IA</Competences_techniques>
+    <Technologies_et_outils>Python ; Kubernetes ; Docker ; Terraform ; AWS ; Azure ; MLflow ; Prometheus</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O47">
+    <Source>StepStone</Source>
+    <Lien_de_l_offre>https://www.stepstone.de/stellenangebote--Generative-AI-Engineer-m-w-d-Berlin-Zalando-SE--11489201-inline.html</Lien_de_l_offre>
+    <Date_de_publication>2026-11-17</Date_de_publication>
+    <Titre_original>Generative AI Engineer (m/w/d)</Titre_original>
+    <Titre_en_anglais>Generative AI Engineer</Titre_en_anglais>
+    <Entreprise>Zalando SE</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>3</Experience_minimale_annees>
+    <Activites_principales>développement d'assistants conversationnels et de moteurs de recommandation enrichis par les LLM ; construction de pipelines RAG sur des catalogues produits à grande échelle ; tests A/B et optimisation de la latence</Activites_principales>
+    <Competences_techniques>IA générative ; LLM ; RAG ; systèmes de recommandation ; recherche hybride ; tests A/B</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; AWS Bedrock ; SageMaker ; Elasticsearch ; FastAPI ; Docker</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O48">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4487912345/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-15</Date_de_publication>
+    <Titre_original>Junior AI &amp; Industrial IoT Engineer (m/f/d)</Titre_original>
+    <Titre_en_anglais>Junior AI &amp; Industrial IoT Engineer</Titre_en_anglais>
+    <Entreprise>Siemens AG</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>1</Experience_minimale_annees>
+    <Activites_principales>développement d'agents d'aide au diagnostic industriel et d'analyse prédictive ; intégration de modèles d'IA sur des plateformes cloud et edge ; création d'API et de tableaux de bord de suivi</Activites_principales>
+    <Competences_techniques>IA appliquée ; apprentissage automatique ; agents IA ; IoT industriel ; développement d'API</Competences_techniques>
+    <Technologies_et_outils>Python ; TensorFlow ; Azure OpenAI ; Docker ; MQTT ; SQL ; Git</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="O49">
+    <Source>StepStone</Source>
+    <Lien_de_l_offre>https://www.stepstone.de/stellenangebote--AI-Research-Engineer-LLMs-m-w-d-Heidelberg-Aleph-Alpha--11495310-inline.html</Lien_de_l_offre>
+    <Date_de_publication>2026-11-23</Date_de_publication>
+    <Titre_original>AI Research Engineer - Sovereign LLMs (m/f/d)</Titre_original>
+    <Titre_en_anglais>AI Research Engineer</Titre_en_anglais>
+    <Entreprise>Aleph Alpha</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>4</Experience_minimale_annees>
+    <Activites_principales>conception d'architectures de modèles de langage souverains et explicables ; développement de techniques d'ancrage factuel et de vérification des sources ; rédaction de publications techniques et transfert vers les produits</Activites_principales>
+    <Competences_techniques>LLM ; explicabilité de l'IA ; ancrage factuel ; RAG ; apprentissage profond ; recherche appliquée</Competences_techniques>
+    <Technologies_et_outils>Python ; PyTorch ; Hugging Face Transformers ; CUDA ; Slurm ; Git</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 7 - Second cycle – Master</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:exactMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>présentiel</Mode_de_travail>
+  </offre>
+  <offre id="O50">
+    <Source>LinkedIn</Source>
+    <Lien_de_l_offre>https://www.linkedin.com/jobs/view/4494112233/</Lien_de_l_offre>
+    <Date_de_publication>2026-11-27</Date_de_publication>
+    <Titre_original>Junior GenAI Software Engineer (m/f/d)</Titre_original>
+    <Titre_en_anglais>Junior GenAI Software Engineer</Titre_en_anglais>
+    <Entreprise>N26</Entreprise>
+    <Pays>Allemagne</Pays>
+    <Niveau>junior</Niveau>
+    <Experience_minimale_annees>1</Experience_minimale_annees>
+    <Activites_principales>intégration de fonctionnalités d'IA générative dans les outils internes et le support client ; développement de microservices Python et de connecteurs RAG sécurisés ; écriture de tests automatisés</Activites_principales>
+    <Competences_techniques>IA générative ; RAG ; développement backend ; sécurité des données ; tests automatisés ; CI/CD</Competences_techniques>
+    <Technologies_et_outils>Python ; FastAPI ; OpenAI API ; LangChain ; PostgreSQL ; AWS ; GitHub Actions</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 6 - First cycle – Bachelor</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+</offres>

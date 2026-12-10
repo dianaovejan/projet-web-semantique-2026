@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Projet Web Sémantique 2026 — Partie 1 (AI Engineer)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    header { background: #1e3a5f; color: #fff; padding: 18px 28px; }
+    header h1 { margin: 0; font-size: 20px; }
+    header p { margin: 4px 0 0; font-size: 13px; opacity: 0.9; }
+    main { max-width: 1240px; margin: 20px auto; padding: 0 20px 40px; }
+    .status-bar { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .pill { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px 14px; font-size: 13px; }
+    .pill strong { color: #1e3a5f; }
+    button { background: #1e3a5f; color: #fff; border: none; border-radius: 6px; padding: 8px 14px; cursor: pointer; font-size: 13px; }
+    button:hover { background: #2b4f7c; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; margin-bottom: 18px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    .card h2 { margin-top: 0; font-size: 16px; color: #1e3a5f; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+    .form-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; align-items: center; }
+    label { font-size: 13px; font-weight: 600; }
+    input, select { padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; }
+    .xsl-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .xsl-table th, .xsl-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; }
+    .xsl-table th { background: #1e3a5f; color: #fff; }
+    .bg-junior { background-color: #dcfce7; }
+    .bg-intermediaire { background-color: #fef9c3; }
+    .bg-senior { background-color: #fee2e2; }
+    .legend { display: flex; gap: 14px; font-size: 12px; margin-bottom: 10px; }
+    .legend span { padding: 3px 8px; border-radius: 4px; border: 1px solid #cbd5e1; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 12px; }
+    .msg-ok { color: #15803d; font-weight: 600; margin-top: 8px; }
+    .msg-err { color: #b91c1c; font-weight: 600; margin-top: 8px; }
+    .table-wrap { max-height: 420px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Projet Web Sémantique 2026 — Partie 1 : Collecte, XSD/XML (DOM &amp; SAX), XPath &amp; XSL</h1>
+    <p>Occupation : 2511.11 – artificial intelligence engineer | Auteurs : Diana | Mihnea</p>
+  </header>
+  <main>
+    <div class="status-bar" id="statusBar">
+      <div class="pill">Chargement...</div>
+    </div>
+
+    <div class="card">
+      <h2>Statistiques des offres</h2>
+      <div id="statsBox">Chargement des statistiques...</div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Filtre par niveau EQF minimum (XPath)</h2>
+        <div class="form-row">
+          <select id="eqfSelect"></select>
+          <button onclick="runEqfFilter()">Filtrer EQF</button>
+        </div>
+        <pre id="eqfResult">Sélectionnez un niveau EQF.</pre>
+      </div>
+
+      <div class="card">
+        <h2>Filtre par technologie (XPath)</h2>
+        <div class="form-row">
+          <select id="techSelect"></select>
+          <button onclick="runTechFilter()">Filtrer Technologie</button>
+        </div>
+        <pre id="techResult">Sélectionnez une technologie.</pre>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Critères multiples (≥ 2 sur 3) triés par expérience croissante</h2>
+        <div class="form-row">
+          <select id="mcPays"><option value="">-- Pays --</option></select>
+          <select id="mcNiveau">
+            <option value="">-- Niveau --</option>
+            <option value="junior">junior</option>
+            <option value="intermédiaire">intermédiaire</option>
+            <option value="senior">senior</option>
+          </select>
+          <select id="mcTech"><option value="">-- Technologie --</option></select>
+          <button onclick="runMultiFilter()">Rechercher (≥ 2 critères)</button>
+        </div>
+        <pre id="mcResult">Choisissez au moins 2 critères.</pre>
+      </div>
+
+      <div class="card">
+        <h2>Détails complets d'une offre (XPath)</h2>
+        <div class="form-row">
+          <select id="offerIdSelect"></select>
+          <button onclick="runOfferDetail()">Voir l'offre</button>
+        </div>
+        <pre id="offerDetailResult">Sélectionnez un identifiant d'offre.</pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Ajouter une nouvelle offre (validée XSD + enregistrée en mémoire &amp; XML)</h2>
+      <form id="addOfferForm" onsubmit="submitNewOffer(event)">
+        <div class="form-row">
+          <label>ID: <input type="text" name="id" placeholder="O51" required style="width:80px"/></label>
+          <label>Entreprise: <input type="text" name="Entreprise" placeholder="Mistral AI" required/></label>
+          <label>Pays: <input type="text" name="Pays" value="France" required style="width:120px"/></label>
+          <label>Date: <input type="text" name="Date_de_publication" value="2026-12-01" required style="width:110px"/></label>
+        </div>
+        <div class="form-row">
+          <label>Titre: <input type="text" name="Titre_original" placeholder="AI Engineer" required style="width:220px"/></label>
+          <label>Niveau:
+            <select name="Niveau">
+              <option value="junior">junior</option>
+              <option value="intermédiaire" selected>intermédiaire</option>
+              <option value="senior">senior</option>
+            </select>
+          </label>
+          <label>Exp. min (ans): <input type="text" name="Experience_minimale_annees" value="2" required style="width:110px"/></label>
+        </div>
+        <div class="form-row">
+          <label>EQF: <select name="Niveau_EQF_minimum" id="formEqf"></select></label>
+          <label>SKOS: <select name="Type_de_correspondance_SKOS" id="formSkos"></select></label>
+        </div>
+        <div class="form-row">
+          <label>Compétences: <input type="text" name="Competences_techniques" value="LLM ; RAG ; agents IA" required style="width:260px"/></label>
+          <label>Technologies: <input type="text" name="Technologies_et_outils" value="Python ; LangGraph ; Docker" required style="width:260px"/></label>
+          <button type="submit">Ajouter &amp; Valider XSD</button>
+        </div>
+      </form>
+      <div id="addOfferMsg"></div>
+    </div>
+
+    <div class="card">
+      <h2>Liste des offres chargées en mémoire &amp; transformées via XSL</h2>
+      <div class="legend">
+        <span class="bg-junior">junior</span>
+        <span class="bg-intermediaire">intermédiaire</span>
+        <span class="bg-senior">senior</span>
+      </div>
+      <div class="table-wrap" id="xslTableContainer">Chargement XSL...</div>
+    </div>
+  </main>
+
+  <script>
+    async function loadState() {
+      const res = await fetch("/api/state");
+      const data = await res.json();
+      document.getElementById("statusBar").innerHTML = `
+        <div class="pill"><strong>DOM en mémoire :</strong> ${data.dom_count} offres</div>
+        <div class="pill"><strong>SAX en mémoire :</strong> ${data.sax_count} offres</div>
+        <div class="pill"><strong>Validation XSD :</strong> ${data.xsd_valid ? "VALIDE (0 erreur)" : "INVALIDE"}</div>
+        <div class="pill"><button onclick="regenXml()">Régénérer XML depuis Excel (DOM)</button></div>
+      `;
+
+      const st = data.stats;
+      document.getElementById("statsBox").innerHTML = `
+        <p><strong>Total offres :</strong> ${st.total_offers} | <strong>Par pays :</strong> ${JSON.stringify(st.by_country)} | <strong>Expérience moyenne par niveau :</strong> ${JSON.stringify(st.avg_experience_by_level)}</p>
+        <p><strong>Top technologies :</strong> ${st.top_technologies.map(x => x[0] + " (" + x[1] + ")").join(", ")}</p>
+        <p><strong>Top compétences :</strong> ${st.top_competences.map(x => x[0] + " (" + x[1] + ")").join(", ")}</p>
+      `;
+
+      const eqfSel = document.getElementById("eqfSelect");
+      const formEqf = document.getElementById("formEqf");
+      eqfSel.innerHTML = "";
+      formEqf.innerHTML = "";
+      data.eqf_options.forEach(e => {
+        eqfSel.add(new Option(e, e));
+        formEqf.add(new Option(e, e));
+      });
+
+      const formSkos = document.getElementById("formSkos");
+      formSkos.innerHTML = "";
+      data.skos_options.forEach(s => formSkos.add(new Option(s, s)));
+
+      const techSel = document.getElementById("techSelect");
+      const mcTech = document.getElementById("mcTech");
+      techSel.innerHTML = "";
+      mcTech.innerHTML = '<option value="">-- Technologie --</option>';
+      data.tech_options.forEach(t => {
+        techSel.add(new Option(t, t));
+        mcTech.add(new Option(t, t));
+      });
+
+      const mcPays = document.getElementById("mcPays");
+      mcPays.innerHTML = '<option value="">-- Pays --</option>';
+      data.countries.forEach(p => mcPays.add(new Option(p, p)));
+
+      const idSel = document.getElementById("offerIdSelect");
+      idSel.innerHTML = "";
+      data.offer_ids.forEach(id => idSel.add(new Option(id, id)));
+
+      await loadXslTable();
+    }
+
+    async function loadXslTable() {
+      const res = await fetch("/api/xsl-table");
+      const data = await res.json();
+      document.getElementById("xslTableContainer").innerHTML = data.html;
+    }
+
+    async function regenXml() {
+      await fetch("/api/regenerate-xml", { method: "POST" });
+      await loadState();
+    }
+
+    async function runEqfFilter() {
+      const eqf = encodeURIComponent(document.getElementById("eqfSelect").value);
+      const res = await fetch(`/api/filter-eqf?eqf=${eqf}`);
+      const data = await res.json();
+      document.getElementById("eqfResult").textContent = JSON.stringify(data.results, null, 2);
+    }
+
+    async function runTechFilter() {
+      const tech = encodeURIComponent(document.getElementById("techSelect").value);
+      const res = await fetch(`/api/filter-tech?tech=${tech}`);
+      const data = await res.json();
+      document.getElementById("techResult").textContent = JSON.stringify(data.results, null, 2);
+    }
+
+    async function runMultiFilter() {
+      const pays = encodeURIComponent(document.getElementById("mcPays").value);
+      const niveau = encodeURIComponent(document.getElementById("mcNiveau").value);
+      const tech = encodeURIComponent(document.getElementById("mcTech").value);
+      const res = await fetch(`/api/multi-filter?pays=${pays}&niveau=${niveau}&tech=${tech}`);
+      const data = await res.json();
+      document.getElementById("mcResult").textContent = JSON.stringify(data.results, null, 2);
+    }
+
+    async function runOfferDetail() {
+      const oid = encodeURIComponent(document.getElementById("offerIdSelect").value);
+      const res = await fetch(`/api/offer?id=${oid}`);
+      const data = await res.json();
+      document.getElementById("offerDetailResult").textContent = JSON.stringify(data.offer || data, null, 2);
+    }
+
+    async function submitNewOffer(ev) {
+      ev.preventDefault();
+      const fd = new FormData(ev.target);
+      const payload = Object.fromEntries(fd.entries());
+      const res = await fetch("/api/add-offer", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+      const msgEl = document.getElementById("addOfferMsg");
+      msgEl.className = data.ok ? "msg-ok" : "msg-err";
+      msgEl.textContent = data.message;
+      if (data.ok) {
+        await loadState();
+      }
+    }
+
+    loadState();
+  </script>
+</body>
+</html>
