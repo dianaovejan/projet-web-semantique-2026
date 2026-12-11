@@ -1000,4 +1000,44 @@
     <Type_de_correspondance_SKOS>skos:closeMatch</Type_de_correspondance_SKOS>
     <Mode_de_travail>hybride</Mode_de_travail>
   </offre>
+  <offre id="o51">
+    <Source>Formulaire Web</Source>
+    <Lien_de_l_offre>https://example.org/offre</Lien_de_l_offre>
+    <Date_de_publication>2026-12-01</Date_de_publication>
+    <Titre_original>Ai Engineer</Titre_original>
+    <Titre_en_anglais>Ai Engineer</Titre_en_anglais>
+    <Entreprise>AI Master</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>intermédiaire</Niveau>
+    <Experience_minimale_annees>2</Experience_minimale_annees>
+    <Activites_principales>développement et déploiement de solutions IA</Activites_principales>
+    <Competences_techniques>LLM ; RAG ; agents IA</Competences_techniques>
+    <Technologies_et_outils>Python ; LangGraph ; Docker</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 5 - Short cycle within or linked to the first cycle (undergraduate)</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:exactMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
+  <offre id="o52">
+    <Source>Formulaire Web</Source>
+    <Lien_de_l_offre>https://example.org/offre</Lien_de_l_offre>
+    <Date_de_publication>2026-12-01</Date_de_publication>
+    <Titre_original>Ai Engineer</Titre_original>
+    <Titre_en_anglais>Ai Engineer</Titre_en_anglais>
+    <Entreprise>AI Master</Entreprise>
+    <Pays>France</Pays>
+    <Niveau>senior</Niveau>
+    <Experience_minimale_annees>5</Experience_minimale_annees>
+    <Activites_principales>développement et déploiement de solutions IA</Activites_principales>
+    <Competences_techniques>LLM ; RAG ; agents IA</Competences_techniques>
+    <Technologies_et_outils>Python ; LangGraph ; Docker</Technologies_et_outils>
+    <Certifications>Aucune</Certifications>
+    <Niveau_EQF_minimum>EQF Level 7 - Second cycle – Master</Niveau_EQF_minimum>
+    <Domaine_d_etudes_ISCED_F>0613 – Software and applications development and analysis</Domaine_d_etudes_ISCED_F>
+    <Occupation_ESCO>2511.11 – artificial intelligence engineer</Occupation_ESCO>
+    <Type_de_correspondance_SKOS>skos:exactMatch</Type_de_correspondance_SKOS>
+    <Mode_de_travail>hybride</Mode_de_travail>
+  </offre>
 </offres>
